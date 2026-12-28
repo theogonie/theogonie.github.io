@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Un paragraphe qui s'ouvre sur une lettrine">
+  <title>Un paragraphe qui s'ouvre sur une lettrine</title>
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A62A3"/>
+      <stop offset="1" stop-color="#27437A"/>
+    </linearGradient>
+  </defs>
+  <rect width="96" height="96" rx="21" fill="url(#ink)"/>
+  <g fill="#FFF9EE">
+    <path d="M19 47V44.2L20.55 43.89Q21.29 43.72 21.66 43.3Q22.04 42.88 22.43 41.81L30.29 20H36.5L44.36 41.94Q44.76 43.02 45.08 43.41Q45.4 43.79 46.17 43.95L47.52 44.21V47H35.07V44.2L36.86 43.95Q37.57 43.83 37.74 43.37Q37.9 42.91 37.61 42L36.56 38.85H27.42L26.41 41.85Q26.14 42.64 26.2 43.23Q26.26 43.81 27.36 43.99L29.06 44.25V47ZM28.48 35.72H35.64L32.24 25H32.11Z"/>
+    <rect x="54" y="26" width="23" height="7" rx="3.5"/>
+    <rect x="54" y="40" width="23" height="7" rx="3.5"/>
+    <rect x="19" y="54" width="58" height="7" rx="3.5"/>
+    <rect x="19" y="68" width="40" height="7" rx="3.5"/>
+  </g>
+</svg>

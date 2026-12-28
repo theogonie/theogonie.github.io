@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Un mot qui ressort dans un texte">
+  <title>Un mot qui ressort dans un texte</title>
+  <defs>
+    <linearGradient id="rose" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#CF5470"/>
+      <stop offset="1" stop-color="#A8324F"/>
+    </linearGradient>
+  </defs>
+  <rect width="96" height="96" rx="21" fill="url(#rose)"/>
+  <g fill="#FFF9EE" fill-opacity="0.5">
+    <rect x="19" y="23" width="34" height="8" rx="4"/>
+    <rect x="19" y="44" width="11" height="8" rx="4"/>
+    <rect x="68" y="44" width="9" height="8" rx="4"/>
+    <rect x="19" y="65" width="44" height="8" rx="4"/>
+  </g>
+  <rect x="35" y="39" width="28" height="18" rx="9" fill="#FFF9EE"/>
+  <path d="M69 15l3 7.5 7.5 3-7.5 3-3 7.5-3-7.5-7.5-3 7.5-3z" fill="#FFF9EE"/>
+</svg>

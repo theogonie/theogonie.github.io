@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Une loupe sur des lignes d'écriture">
+  <title>Une loupe sur des lignes d'écriture</title>
+  <defs>
+    <linearGradient id="amber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F0A040"/>
+      <stop offset="1" stop-color="#D9781F"/>
+    </linearGradient>
+  </defs>
+  <rect width="96" height="96" rx="21" fill="url(#amber)"/>
+  <g fill="none" stroke="#FFF9EE" stroke-linecap="round">
+    <circle cx="41" cy="41" r="22" stroke-width="8" fill="#FFF9EE" fill-opacity="0.16"/>
+    <path d="M58.5 58.5 L76 76" stroke-width="11"/>
+  </g>
+  <g fill="#FFF9EE">
+    <rect x="28" y="31" width="26" height="7" rx="3.5"/>
+    <rect x="28" y="44" width="17" height="7" rx="3.5"/>
+  </g>
+</svg>

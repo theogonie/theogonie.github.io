@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Six extensions pour Zotero : ZotGrid, ZotEpub, ZotFocus, ZotNV, ZotVocab, ZotMots</title>
+<meta name="description" content="Six extensions libres pour Zotero : une bibliothèque en images, un lecteur d'EPUB mieux mis en page, un mode de lecture concentrée, un explorateur de notes, des cartes de révision et le relevé des mots rares d'un livre.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/zotgrid.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#extensions">Aller aux extensions</a>
+
+<header class="wrap">
+  <div class="top">
+    <a href="https://github.com/theochass">github.com/theochass</a>
+    <nav class="languages" aria-label="Langue de la page">
+      <span class="here" lang="fr">Français</span>
+      <a href="en.html" lang="en" hreflang="en">English</a>
+    </nav>
+  </div>
+
+  <div class="hero">
+    <h1>Six extensions pour lire, noter et apprendre dans Zotero</h1>
+    <p class="lead">Des extensions libres pour <strong>Zotero</strong>, chacune faite pour une seule chose&nbsp;: voir sa bibliothèque, lire un livre confortablement, retrouver une note, réviser un mot. Elles s'installent séparément et travaillent sur votre ordinateur.</p>
+
+    <ul class="shelf" aria-label="Les six extensions">
+      <li><a class="zotgrid" href="#zotgrid"><img src="assets/zotgrid.svg" width="44" height="44" alt=""><div><b>ZotGrid</b><span>La bibliothèque en images</span></div></a></li>
+      <li><a class="zotepub" href="#zotepub"><img src="assets/zotepub.svg" width="44" height="44" alt=""><div><b>ZotEpub</b><span>Des EPUB bien mis en page</span></div></a></li>
+      <li><a class="zotfocus" href="#zotfocus"><img src="assets/zotfocus.svg" width="44" height="44" alt=""><div><b>ZotFocus</b><span>Lire sans rien autour</span></div></a></li>
+      <li><a class="zotnv" href="#zotnv"><img src="assets/zotnv.svg" width="44" height="44" alt=""><div><b>ZotNV</b><span>Retrouver une note</span></div></a></li>
+      <li><a class="zotvocab" href="#zotvocab"><img src="assets/zotvocab.svg" width="44" height="44" alt=""><div><b>ZotVocab</b><span>Réviser son vocabulaire</span></div></a></li>
+      <li><a class="zotmots" href="#zotmots"><img src="assets/zotmots.svg" width="44" height="44" alt=""><div><b>ZotMots</b><span>Les mots rares d'un livre</span></div></a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="extensions" class="wrap">
+
+  <section class="extension zotgrid" id="zotgrid" aria-labelledby="zotgrid-nom">
+    <div class="words">
+      <p class="kind">Parcourir</p>
+      <div class="name"><img src="assets/zotgrid.svg" width="56" height="56" alt=""><h2 id="zotgrid-nom">ZotGrid</h2></div>
+      <p class="claim">La bibliothèque en images, à la place du tableau.</p>
+      <p>Une grille défilante d'aperçus&nbsp;: une page de chaque PDF, la couverture de chaque EPUB, les images et les pages web enregistrées. Un bouton, ou <kbd>⇧⌘J</kbd>, passe de la liste de Zotero à la grille.</p>
+      <ul class="points">
+        <li>Zoom au pincement ou à la molette, de la planche-contact à la grande carte.</li>
+        <li>Mur d'images sans titres, ou cartes avec auteur, année et publication.</li>
+        <li>Barre d'espace&nbsp;: le document en grand, page par page.</li>
+        <li>Couverture au choix pour un livre sans fichier.</li>
+      </ul>
+      <p class="origin">Version modifiée de <a href="https://github.com/gchapron/ZoteroThumbLibrary">ZoteroThumbLibrary</a>, de gchapron. Licence AGPL-3.0.</p>
+      <div class="actions">
+        <a class="button main" href="https://github.com/theochass/ZotGrid/releases/latest">Télécharger</a>
+        <a class="button" href="https://github.com/theochass/ZotGrid/blob/HEAD/README.fr.md">Documentation</a>
+        <a class="button" href="https://github.com/theochass/ZotGrid">Code source</a>
+      </div>
+    </div>
+    <figure class="shot">
+      <img src="assets/zotgrid.webp" width="1400" height="1030" alt="La bibliothèque de Zotero affichée en grille : couvertures de livres, photographies et premières pages d'articles, chacune au-dessus de son titre." decoding="async">
+      <figcaption>La grille avec titres, sur une bibliothèque d'essai.</figcaption>
+    </figure>
+  </section>
+
+  <section class="extension zotepub" id="zotepub" aria-labelledby="zotepub-nom">
+    <div class="words">
+      <p class="kind">Lire</p>
+      <div class="name"><img src="assets/zotepub.svg" width="56" height="56" alt=""><h2 id="zotepub-nom">ZotEpub</h2></div>
+      <p class="claim">Une vraie mise en page pour les EPUB.</p>
+      <p>Le lecteur de Zotero affiche les livres avec des marges fixes et des lignes très longues. ZotEpub ajoute à son panneau «&nbsp;Aa&nbsp;» les réglages d'un typographe&nbsp;: police, interligne, césure, marges, largeur des lignes, couleurs de la page.</p>
+      <ul class="points">
+        <li>Onze polices choisies pour lire à l'écran, fournies avec l'extension.</li>
+        <li>Six associations de couleurs pour la page et le texte, claires et sombres.</li>
+        <li>Des réglages pour tous les livres, ou pour un seul.</li>
+        <li>Rend leurs polices aux livres que le lecteur affiche avec une police de remplacement.</li>
+      </ul>
+      <p class="origin">Licence AGPL-3.0. Polices sous licence libre (OFL, CC&nbsp;BY), fournies sans modification.</p>
+      <div class="actions">
+        <a class="button main" href="https://github.com/theochass/ZotEpub/releases/latest">Télécharger</a>
+        <a class="button" href="https://github.com/theochass/ZotEpub#readme">Documentation</a>
+        <a class="button" href="https://github.com/theochass/ZotEpub">Code source</a>
+      </div>
+    </div>
+    <figure class="shot">
+      <img src="assets/zotepub.webp" width="1400" height="1000" alt="Deux pages d'un livre dans le lecteur de Zotero : des colonnes de texte justifié, en caractères à empattements, avec de larges marges." loading="lazy" decoding="async">
+      <figcaption>Un livre d'essai, mis en page avec les réglages de ZotEpub.</figcaption>
+    </figure>
+  </section>
+
+  <section class="extension zotfocus" id="zotfocus" aria-labelledby="zotfocus-nom">
+    <div class="words">
+      <p class="kind">Lire</p>
+      <div class="name"><img src="assets/zotfocus.svg" width="56" height="56" alt=""><h2 id="zotfocus-nom">ZotFocus</h2></div>
+      <p class="claim">Lire sans rien autour.</p>
+      <p>Un mode de lecture concentrée&nbsp;: les onglets, les barres et les volets disparaissent, il ne reste que le document. Les barres reviennent quand la souris approche du bord de l'écran.</p>
+      <ul class="points">
+        <li>Plein écran, ou simple masquage dans la fenêtre.</li>
+        <li>Table des matières au bord gauche, compteur de pages dans un coin.</li>
+        <li>Largeur maximale pour les PDF, pour ne pas lire d'un bord à l'autre.</li>
+        <li><kbd>Échap</kbd> pour quitter&nbsp;; le raccourci et ce qui est masqué se règlent.</li>
+      </ul>
+      <p class="origin">Version modifiée de <a href="https://github.com/dschaehi/Zotero-Focused-Mode">Zotero Focused Mode</a>, de dschaehi. Licence BSD à deux clauses.</p>
+      <div class="actions">
+        <a class="button main" href="https://github.com/theochass/ZotFocus/releases/latest">Télécharger</a>
+        <a class="button" href="https://github.com/theochass/ZotFocus/blob/HEAD/README.fr.md">Documentation</a>
+        <a class="button" href="https://github.com/theochass/ZotFocus">Code source</a>
+      </div>
+    </div>
+    <figure class="shot">
+      <img src="assets/zotfocus.webp" width="1366" height="768" alt="Un PDF affiché seul au milieu de l'écran, sans onglets, sans barre d'outils ni volets." loading="lazy" decoding="async">
+      <figcaption>Un PDF en mode concentré, sur un document d'essai.</figcaption>
+    </figure>
+  </section>
+
+  <section class="extension zotnv" id="zotnv" aria-labelledby="zotnv-nom">
+    <div class="words">
+      <p class="kind">Noter</p>
+      <div class="name"><img src="assets/zotnv.svg" width="56" height="56" alt=""><h2 id="zotnv-nom">ZotNV</h2></div>
+      <p class="claim">Retrouver une note en la tapant.</p>
+      <p>Un explorateur de notes à la manière de Notational Velocity et de nvALT&nbsp;: un seul champ pour chercher et pour créer, une liste qui se réduit à chaque frappe, et l'éditeur de notes de Zotero à côté.</p>
+      <ul class="points">
+        <li>Recherche dans les titres, le texte et les marqueurs, sans souci des accents.</li>
+        <li>Filtres <code>#marqueur</code>, <code>-mot</code> et dates&nbsp;; liens <code>[[Titre]]</code> entre notes.</li>
+        <li>Une page pour écrire&nbsp;: couleurs, police, longueur des lignes, marges.</li>
+        <li>Dans un onglet ou dans une fenêtre à part&nbsp;; export en Markdown.</li>
+      </ul>
+      <p class="origin">Licence AGPL-3.0.</p>
+      <div class="actions">
+        <a class="button main" href="https://github.com/theochass/ZotNV/releases/latest">Télécharger</a>
+        <a class="button" href="https://github.com/theochass/ZotNV#readme">Documentation</a>
+        <a class="button" href="https://github.com/theochass/ZotNV">Code source</a>
+      </div>
+    </div>
+    <figure class="shot">
+      <img src="assets/zotnv.webp" width="1400" height="878" alt="L'onglet Notes de ZotNV : un champ de recherche en haut, la liste des notes trouvées à gauche avec les mots cherchés surlignés, et la note ouverte à droite." loading="lazy" decoding="async">
+      <figcaption>Une recherche dans des notes fictives.</figcaption>
+    </figure>
+  </section>
+
+  <section class="extension zotvocab" id="zotvocab" aria-labelledby="zotvocab-nom">
+    <div class="words">
+      <p class="kind">Apprendre</p>
+      <div class="name"><img src="assets/zotvocab.svg" width="56" height="56" alt=""><h2 id="zotvocab-nom">ZotVocab</h2></div>
+      <p class="claim">Réviser son vocabulaire, un peu chaque jour.</p>
+      <p>Les documents de type «&nbsp;Entrée de dictionnaire&nbsp;» deviennent des cartes de révision&nbsp;: le mot d'un côté, sa définition de l'autre. L'extension choisit chaque jour les cartes à revoir, en espaçant de plus en plus celles que vous connaissez.</p>
+      <ul class="points">
+        <li>Quatre réponses possibles, au clavier ou à la souris.</li>
+        <li>Du mot vers la définition, ou l'inverse.</li>
+        <li>La bibliothèque n'est jamais modifiée&nbsp;: le suivi est gardé dans un fichier à part.</li>
+      </ul>
+      <p class="origin">Licence AGPL-3.0.</p>
+      <div class="actions">
+        <a class="button main" href="https://github.com/theochass/ZotVocab/releases/latest">Télécharger</a>
+        <a class="button" href="https://github.com/theochass/ZotVocab#readme">Documentation</a>
+        <a class="button" href="https://github.com/theochass/ZotVocab">Code source</a>
+      </div>
+    </div>
+    <figure class="shot">
+      <img src="assets/zotvocab.webp" width="1400" height="878" alt="Une carte de révision retournée : le mot, sa définition, et quatre boutons pour juger sa réponse." loading="lazy" decoding="async">
+      <figcaption>Le verso d'une carte, avec les quatre réponses.</figcaption>
+    </figure>
+  </section>
+
+  <section class="extension zotmots" id="zotmots" aria-labelledby="zotmots-nom">
+    <div class="words">
+      <p class="kind">Apprendre</p>
+      <div class="name"><img src="assets/zotmots.svg" width="56" height="56" alt=""><h2 id="zotmots-nom">ZotMots</h2></div>
+      <p class="claim">Les mots rares et érudits d'un livre.</p>
+      <p>Un clic droit sur un livre en français, EPUB ou PDF, et l'extension crée une note&nbsp;: un tableau par catégorie, avec chaque mot, sa définition, la phrase où il se trouve et sa page.</p>
+      <ul class="points">
+        <li>Mots érudits, rares, spécialisés, inventés par l'auteur&nbsp;: chacun dans sa catégorie.</li>
+        <li>Définitions tirées du Wiktionnaire, fournies avec l'extension.</li>
+        <li>Aucune IA, aucun service en ligne&nbsp;: le livre est lu sur votre ordinateur, et jamais modifié.</li>
+      </ul>
+      <p class="origin">Licence AGPL-3.0. Lexiques sous leurs licences propres, détaillées dans le dépôt.</p>
+      <div class="actions">
+        <a class="button main" href="https://github.com/theochass/ZotMots/releases/latest">Télécharger</a>
+        <a class="button" href="https://github.com/theochass/ZotMots#readme">Documentation</a>
+        <a class="button" href="https://github.com/theochass/ZotMots">Code source</a>
+      </div>
+    </div>
+    <figure class="shot">
+      <img src="assets/zotmots.webp" width="1400" height="912" alt="Une note « Mots rares » dans Zotero : un résumé, puis un tableau de mots érudits avec leur définition, la phrase du livre et la page." loading="lazy" decoding="async">
+      <figcaption>La note créée pour un livre inventé pour les essais.</figcaption>
+    </figure>
+  </section>
+
+  <section class="notes" id="installer" aria-labelledby="installer-titre">
+    <h2 id="installer-titre">Installer une extension</h2>
+    <p>Chaque extension est un fichier <code>.xpi</code>, publié avec sa version sur GitHub.</p>
+    <ol class="steps">
+      <li><strong>Télécharger</strong><span>Le bouton «&nbsp;Télécharger&nbsp;» mène à la dernière version&nbsp;: prenez le fichier <code>.xpi</code>. Dans Firefox, faites un clic droit puis «&nbsp;Enregistrer la cible du lien sous…&nbsp;».</span></li>
+      <li><strong>Ouvrir les extensions</strong><span>Dans Zotero&nbsp;: Outils → Extensions, puis la roue dentée → «&nbsp;Install Plugin From File…&nbsp;».</span></li>
+      <li><strong>Choisir le fichier</strong><span>L'extension est active aussitôt. Les versions suivantes s'installent d'elles-mêmes.</span></li>
+    </ol>
+    <p class="advice">Pour mettre à jour à la main, installez le nouveau fichier <strong>par-dessus</strong> l'ancien, sans cliquer «&nbsp;Remove&nbsp;» avant&nbsp;: retirer puis réinstaller dans la même fenêtre fait disparaître l'extension au redémarrage de Zotero.</p>
+  </section>
+
+  <section class="notes" id="a-savoir" aria-labelledby="a-savoir-titre">
+    <h2 id="a-savoir-titre">À savoir</h2>
+    <ul class="facts">
+      <li><strong>Versions de Zotero</strong><span>Les extensions sont essayées avec Zotero&nbsp;10 et Zotero&nbsp;11. Une version plus récente de Zotero les désactive tant qu'elles n'ont pas été essayées avec elle&nbsp;; leur mise à jour s'installe ensuite d'elle-même.</span></li>
+      <li><strong>Systèmes</strong><span>Les extensions sont essayées sous macOS. Windows et Linux n'ont pas été essayés.</span></li>
+      <li><strong>Vos données restent chez vous</strong><span>Tout se fait sur votre ordinateur. Une seule fonction interroge un service en ligne, et elle est désactivée au départ&nbsp;: la recherche de couvertures de ZotGrid, qui envoie l'ISBN du livre à Open Library. Zotero, lui, vérifie les mises à jour des extensions auprès de GitHub.</span></li>
+      <li><strong>Logiciels libres</strong><span>Le code est public, sous licence AGPL-3.0 (BSD à deux clauses pour ZotFocus). Les signalements et les propositions se font sur le dépôt de chaque extension.</span></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <p>Extensions publiées par <a href="https://github.com/theochass">theochass</a> sur GitHub.</p>
+  <p>Ces extensions sont indépendantes&nbsp;: elles ne sont ni produites ni approuvées par l'équipe de Zotero. Zotero est une marque de la Corporation for Digital Scholarship.</p>
+</footer>
+</body>
+</html>
