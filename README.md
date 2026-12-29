@@ -4,7 +4,7 @@ Une page statique qui présente six extensions pour Zotero : ZotGrid, ZotEpub, Z
 
 - `index.html` : la page en français.
 - `en.html` : la même page en anglais.
-- `style.css` : la feuille de style, commune aux deux, avec un thème clair et un thème sombre.
+- `style.css` : la feuille de style, commune aux deux, avec un thème clair et un thème sombre. Elle est volontairement dépouillée, dans l'esprit des fenêtres de Zotero : page blanche, police du système, filets fins, un seul bleu pour ce qui se clique.
 - `assets/` : les logos (SVG) et une capture par extension (WebP).
 - `.nojekyll` : dit à GitHub Pages de servir les fichiers tels quels.
 
